@@ -55,7 +55,7 @@ def mismatches(sheet: str, facts, products, terms: str, bottle: str) -> list[str
         expect("bottle", m.group(1), bottle.removesuffix(" bottle"))
     if search(r"We do not offer credit terms") and search(r"payment is due on delivery"):
         expect("payment terms", "Due on delivery", terms)
-    if m := search(r"are Bengaluru time \((\w+/\w+)"):
+    if m := search(r"are Bangalore time \((\w+/\w+)"):
         expect("time zone", m.group(1), facts.schedule.timezone.key)
     if m := search(r"No longer sold: ([^.]+)\."):
         gone = set(m.group(1).split(", "))

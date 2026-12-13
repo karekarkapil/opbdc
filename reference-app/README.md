@@ -4,7 +4,7 @@ Companion to Chapters 6, 7 and 9 of *1 Person, Billion Dollar Conglomerate* (202
 
 A small ordering product built end to end with a coding agent, following the book's method: a one-page spec, a standing instruction file, tests written before the code, small reviewed changes, continuous integration, and the full history of briefs and reviews. It replaces the long code listings of the 2025 draft.
 
-The product is the reorder page for **Copper Pot Mixers**, the fictional Bengaluru company from the Chapter 3 context kit, which sells craft cocktail mixers to independent bars and cafes. A bar manager, on a phone, late at night after closing, sees their last three orders, repeats one with adjusted quantities, confirms, and is told the delivery day. Every fact it states (prices, the Sunday 8 pm cut-off, the delivery day for each area, the delivery charge, the 30-minute cancel window) comes from the company's [facts sheet](../context-kit/examples/beverage-company/facts-sheet.md), and a test fails if the two drift apart.
+The product is the reorder page for **Copper Pot Mixers**, the fictional Bangalore company from the Chapter 3 context kit, which sells craft cocktail mixers to independent bars and cafes. A bar manager, on a phone, late at night after closing, sees their last three orders, repeats one with adjusted quantities, confirms, and is told the delivery day. Every fact it states (prices, the Sunday 8 pm cut-off, the delivery day for each area, the delivery charge, the 30-minute cancel window) comes from the company's [facts sheet](../context-kit/examples/beverage-company/facts-sheet.md), and a test fails if the two drift apart.
 
 It was built by a coding agent (Claude) on 2026-09-26, working from the briefs in [`history/`](history/), which also record every review, every failed test run and every mistake. The founder in the story, Meera, is fictional; so are the bars.
 
@@ -49,7 +49,7 @@ DEMO_MODE=1 uvicorn app.main:app --reload
 
 On Windows, set the variable on its own line first: in PowerShell, `$env:DEMO_MODE = "1"`, then `uvicorn app.main:app --reload`; in Command Prompt, `set DEMO_MODE=1`, then the same `uvicorn` line.
 
-Open http://127.0.0.1:8000. Demo mode shows a page where you choose a bar and, if you like, a pretend time in Bengaluru, which stands in for a real sign-in. `python -m app.seed --reset` starts again from scratch.
+Open http://127.0.0.1:8000. Demo mode shows a page where you choose a bar and, if you like, a pretend time in Bangalore, which stands in for a real sign-in. `python -m app.seed --reset` starts again from scratch.
 
 ## Run the tests
 

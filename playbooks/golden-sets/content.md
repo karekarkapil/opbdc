@@ -30,7 +30,7 @@ Content is harder to grade than a support reply or a bank line, because there is
 
 ## Example cases
 
-*Copper Pot Mixers is a fictional company used for illustration. It sells craft cocktail mixers to independent bars and cafes in Bengaluru.*
+*Copper Pot Mixers is a fictional company used for illustration. It sells craft cocktail mixers to independent bars and cafes in Bangalore.*
 
 ### Case 1: Newsletter opening
 **Brief:** Monthly newsletter to bar and cafe customers; theme: the new tasting kit.

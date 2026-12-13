@@ -19,7 +19,7 @@ If you do not code, you never need to run anything here except, optionally, the 
 ## Conventions
 
 - **Fill-in fields** look like `[Company name]` or `[YYYY-MM-DD]`. Checklists use `- [ ]` boxes.
-- **Fictional examples.** Worked examples use two invented companies: **Copper Pot Mixers**, a small Bengaluru business selling craft cocktail mixers to independent bars and cafes, and **Ledgerly**, a small bookkeeping-software company for micro businesses and their bookkeepers. Any resemblance to a real business is unintended. Figures in examples are illustrations, not data.
+- **Fictional examples.** Worked examples use two invented companies: **Copper Pot Mixers**, a small Bangalore business selling craft cocktail mixers to independent bars and cafes, and **Ledgerly**, a small bookkeeping-software company for micro businesses and their bookkeepers. Any resemblance to a real business is unintended. Figures in examples are illustrations, not data.
 - **Book terms are exact.** The six-part brief, the five-rung trust ladder, the nine-part spec and the rest use the same names and order as the chapters.
 - **Not professional advice.** Files touching law, tax or finance say so and tell you when to consult a qualified lawyer or accountant where you operate. The legal templates are starting points that require a lawyer's review.
 - **No secrets.** Nothing here needs a password, key or real customer data, and nothing you fill in for an agent to read should contain them.

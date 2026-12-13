@@ -96,7 +96,7 @@ Read: facts sheet, voice guide, support playbook.
 Don't: promise a delivery day that the facts sheet's schedule does not give.
 Done when: replies drafted in the support queue, one per message.
 Show me: for each reply, the facts-sheet line it relies on.
-Ask before: anything about a damaged product, a discount or a delivery outside Bengaluru.
+Ask before: anything about a damaged product, a discount or a delivery outside Bangalore.
 ```
 
 ---

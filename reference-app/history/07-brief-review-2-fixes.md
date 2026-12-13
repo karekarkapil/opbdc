@@ -76,7 +76,7 @@ Close every finding the second independent review of the companion repository (k
 | No Windows form of `DEMO_MODE=1` | **Fixed:** PowerShell and Command Prompt, each setting the variable on its own line (a `set X=1 && ...` one-liner would include a trailing space, and the app requires exactly `1`). |
 | Empty `.github/workflows/` in this folder | **Not deleted here** (this agent cannot delete files). It holds no files, so git does not track it; delete the folder locally. |
 | Brief 06 layout | **Fixed:** set out in the same sections as briefs 01 to 05, with a dated note; content unchanged apart from spelling. |
-| Brief 04's open questions | **Answered on the facts sheet,** which now states that its times are Bengaluru time (Asia/Kolkata) and lists Guava and Pink Salt as no longer sold, with a change-history row. The drift test checks both. `facts/facts.toml` changed only in comments. Brief 04 has a dated note. |
+| Brief 04's open questions | **Answered on the facts sheet,** which now states that its times are Bangalore time (Asia/Kolkata) and lists Guava and Pink Salt as no longer sold, with a change-history row. The drift test checks both. `facts/facts.toml` changed only in comments. Brief 04 has a dated note. |
 
 **Other changes.** `.mypy_cache/` added to `.gitignore` and `.dockerignore`; the seed's comment on the discontinued flavor now points at the sheet; README test counts (97) and the line count of `app/` (about 1,050) updated; the history index's note on later edits now lists the dated notes and the spelling change.
 

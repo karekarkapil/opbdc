@@ -85,7 +85,7 @@ Then get back to your first ten human customers ([first-ten.md](first-ten.md)).
 
 *Copper Pot Mixers and Ledgerly are fictional companies used for illustration. Their facts sheets are the source of every value below.*
 
-**Copper Pot Mixers** ([facts sheet](../context-kit/examples/beverage-company/facts-sheet.md)), selling to bars and cafes in Bengaluru:
+**Copper Pot Mixers** ([facts sheet](../context-kit/examples/beverage-company/facts-sheet.md)), selling to bars and cafes in Bangalore:
 
 - Methods: a payment link (card or UPI) or bank transfer, the methods bars already use. No credit terms: payment is due on delivery, and an invoice unpaid 48 hours after delivery is overdue.
 - Invoices: sent by email at dispatch, with a payment link, by the finance agent (rung 3); one polite reminder once overdue; reminders to the top ten accounts are held for Meera (rung 2).

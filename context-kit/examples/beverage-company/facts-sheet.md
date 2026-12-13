@@ -34,12 +34,12 @@ No longer sold: Guava and Pink Salt. Older orders may still list it; it cannot b
 ## Ordering
 - Minimum order: one case (six bottles, flavors can be mixed).
 - How to order: the reorder page, WhatsApp, or email to hello@copperpot.example.
-- Times: all days and times on this sheet are Bengaluru time (Asia/Kolkata, India Standard Time).
+- Times: all days and times on this sheet are Bangalore time (Asia/Kolkata, India Standard Time).
 - Weekly cut-off: Sunday 8 pm for delivery that week. Orders after the cut-off are delivered the following week.
 - Cancelling: orders on the reorder page can be cancelled within 30 minutes of placing them. After that, message us and Meera will decide.
 
 ## Delivery
-- Where: within Bengaluru city limits only.
+- Where: within Bangalore city limits only.
 - When: Monday to Thursday. Each area has a fixed delivery day, shown in the delivery schedule below.
 - We do not deliver on Fridays or weekends, because bar kitchens are closed to deliveries during the weekend rush.
 - Charge: free for two cases or more; otherwise Rs 150 per delivery.
@@ -79,7 +79,7 @@ No longer sold: Guava and Pink Salt. Older orders may still list it; it cannot b
 ## Change history
 | Date | What changed | Old value | New value |
 |---|---|---|---|
-| 2026-09-26 | Time zone and discontinued flavors written down (they were assumed before) | Not stated | Bengaluru time; Guava and Pink Salt no longer sold |
+| 2026-09-26 | Time zone and discontinued flavors written down (they were assumed before) | Not stated | Bangalore time; Guava and Pink Salt no longer sold |
 | 2026-08-10 | Goodwill credit for our own mistakes | Meera only | Assistant may add up to Rs 300 per customer per month (decision D-8) |
 | 2026-07-01 | Tender Coconut and Lemongrass price | Rs 520 | Rs 560 |
 | 2026-04-15 | Delivery charge threshold | free for three cases | free for two cases |

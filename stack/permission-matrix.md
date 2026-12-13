@@ -51,7 +51,7 @@ Last checked: [YYYY-MM-DD] by [name]
 
 ## Worked example: Copper Pot Mixers
 
-*Illustration: Copper Pot Mixers is a fictional company, a small Bengaluru business selling craft cocktail mixers to independent bars and cafes. The rungs match the trust-ladder example in Chapter 4.*
+*Illustration: Copper Pot Mixers is a fictional company, a small Bangalore business selling craft cocktail mixers to independent bars and cafes. The rungs match the trust-ladder example in Chapter 4.*
 
 Last checked: 2026-09-01 by the founder
 

@@ -1,7 +1,7 @@
 """Unit tests for the delivery-day rule (spec B1 to B3) and the facts file.
 
 Facts sheet: "Weekly cut-off: Sunday 8 pm for delivery that week." Each area has a
-fixed delivery day, Monday to Thursday. Bengaluru is on India Standard Time
+fixed delivery day, Monday to Thursday. Bangalore is on India Standard Time
 (UTC+5:30, no daylight saving).
 
 Calendar used below (2026): Sat 26 Sep, Sun 27 Sep, Mon 28 Sep, Thu 1 Oct,
@@ -51,16 +51,16 @@ def test_delivery_day_by_area_around_the_sunday_cutoff(area, placed_at, expected
 
 
 def test_the_cutoff_is_judged_in_india_time_not_server_time():
-    # 14:29:59 UTC is 19:59:59 in Bengaluru (UTC+5:30): just in time.
+    # 14:29:59 UTC is 19:59:59 in Bangalore (UTC+5:30): just in time.
     in_time = datetime(2026, 9, 27, 14, 29, 59, tzinfo=UTC)
     assert delivery_day(in_time, SCHEDULE, "Indiranagar").date == date(2026, 9, 28)
-    # 14:30 UTC is 20:00 in Bengaluru: the cut-off.
+    # 14:30 UTC is 20:00 in Bangalore: the cut-off.
     too_late = datetime(2026, 9, 27, 14, 30, tzinfo=UTC)
     assert delivery_day(too_late, SCHEDULE, "Indiranagar").date == date(2026, 10, 5)
 
 
 def test_a_server_still_on_sunday_while_bengaluru_is_on_monday():
-    # 19:00 UTC on Sunday is 00:30 on Monday in Bengaluru: today's delivery is already missed.
+    # 19:00 UTC on Sunday is 00:30 on Monday in Bangalore: today's delivery is already missed.
     placed = datetime(2026, 9, 27, 19, 0, tzinfo=UTC)
     result = delivery_day(placed, SCHEDULE, "Indiranagar")
     assert result.date == date(2026, 10, 5)

@@ -1,4 +1,4 @@
-"""Create a demo database for Copper Pot Mixers, Bengaluru.
+"""Create a demo database for Copper Pot Mixers, Bangalore.
 
     python -m app.seed            # creates data/copper_pot.db (or $COPPER_POT_DB)
     python -m app.seed --reset    # starts again from scratch
@@ -50,7 +50,7 @@ def seed(path: Path, now: datetime) -> None:
     price = {pid: rupees * 100 for pid, (_, rupees, _) in zip(ids, PRODUCTS, strict=True)}
 
     def past(account: int, area: str, days_ago: int, hour: int, *lines):
-        """An order placed `days_ago` days ago at about `hour` o'clock, Bengaluru time."""
+        """An order placed `days_ago` days ago at about `hour` o'clock, Bangalore time."""
         local = now.astimezone(facts.schedule.timezone) - timedelta(days=days_ago)
         placed = local.replace(hour=hour, minute=40, second=0, microsecond=0)
         day = delivery_day(placed, facts.schedule, area)

@@ -8,7 +8,7 @@ Make the app tell customers exactly what Copper Pot Mixers' facts sheet says. Re
 
 ## Context
 
-- The source of truth: `context-kit/examples/beverage-company/facts-sheet.md` in this repository (last checked 2026-09-01). Bengaluru; time zone Asia/Kolkata; prices in rupees per 750 ml bottle, sold in cases of six, mixed cases allowed, minimum one case; weekly cut-off Sunday 8 pm for delivery that week; a fixed delivery day by area, Monday to Thursday only, never Fridays or weekends; "other areas: ask, Meera confirms the day"; delivery free from two cases, otherwise Rs 150; payment due on delivery, no credit terms; cancel within 30 minutes, after that Meera decides. The founder is Meera.
+- The source of truth: `context-kit/examples/beverage-company/facts-sheet.md` in this repository (last checked 2026-09-01). Bangalore; time zone Asia/Kolkata; prices in rupees per 750 ml bottle, sold in cases of six, mixed cases allowed, minimum one case; weekly cut-off Sunday 8 pm for delivery that week; a fixed delivery day by area, Monday to Thursday only, never Fridays or weekends; "other areas: ask, Meera confirms the day"; delivery free from two cases, otherwise Rs 150; payment due on delivery, no credit terms; cancel within 30 minutes, after that Meera decides. The founder is Meera.
 - The same folder's `specifications.md` and `decision-log.md`: the spec's open question about owner approval was answered (two owners said yes, one asked for a notification, now in the backlog).
 - `playbooks/one-page-spec.md`: the Chapter 6 spec, unchanged.
 - Brief 03's review fixes, already made.
@@ -23,7 +23,7 @@ Make the app tell customers exactly what Copper Pot Mixers' facts sheet says. Re
 
 ## Definition of done
 
-- Facts file, seed data, spec, tests, templates, README notes and AGENTS.md all say Bengaluru, rupees, Sunday 8 pm, area days, no credit.
+- Facts file, seed data, spec, tests, templates, README notes and AGENTS.md all say Bangalore, rupees, Sunday 8 pm, area days, no credit.
 - `pytest` passes with warnings as errors; `ruff` passes.
 - The pages walked again at phone width.
 
@@ -44,7 +44,7 @@ Make the app tell customers exactly what Copper Pot Mixers' facts sheet says. Re
 **Why this step happened.** A reviewer working across the whole companion repository noticed that this app contradicted the company it belongs to. The fault was the builder's: brief 01 read Chapters 3, 6, 7 and 9 but not the company's own context kit, and filled the gaps with invented facts. Nothing in the book's text was wrong. The lesson is in AGENTS.md.
 
 **What changed.**
-- `facts/facts.toml`: rewritten from the facts sheet, with each value next to the sentence it comes from. Bengaluru time; Sunday 8 pm cut-off; the twelve areas and their days; no deliveries Friday to Sunday; cases of six; Rs 150 delivery under two cases; 30-minute cancel; rupees. One page rule, not a company fact, is marked as such: at most 60 bottles of a flavor.
+- `facts/facts.toml`: rewritten from the facts sheet, with each value next to the sentence it comes from. Bangalore time; Sunday 8 pm cut-off; the twelve areas and their days; no deliveries Friday to Sunday; cases of six; Rs 150 delivery under two cases; 30-minute cancel; rupees. One page rule, not a company fact, is marked as such: at most 60 bottles of a flavor.
 - Delivery rule (`app/delivery.py`): the delivery day now depends on the bar's area. This forced a real design question. With a Sunday cut-off, "after the cut-off" cannot mean "after this week's cut-off": a manager ordering at 1 am on Monday is after Sunday's cut-off, but also before next Sunday's. The rule now compares the delivery day with the soonest day the area is ever served, today included. If the order goes later than that, it missed a cut-off, and the page says which delivery it missed and why (AT3). This is decision B2 in the spec.
 - New rules from the sheet, each with failing tests first: whole cases of six, flavors mixed (B8); the delivery charge (B14); a day by area; "Day to be confirmed, Meera will message you" for areas without one (B15); after the cancel window, "Meera will decide" (AT6).
 - Money: paise, written the Indian way (Rs 1,40,000), in `app/money.py`.
@@ -53,9 +53,9 @@ Make the app tell customers exactly what Copper Pot Mixers' facts sheet says. Re
 - A new guard, `tests/test_facts_sheet.py`, reads the facts sheet and fails if the cut-off, cancel window, case size, delivery charge, bottle size, payment terms, area days or prices differ from the app's copies. It has a positive control: a copy of the sheet with a changed cut-off and price must be caught.
 
 **Tests changed, and why.** Every change is a fact change, not a loosening:
-- Fixtures: London to Bengaluru, pence to paise, packs to bottles in whole cases, bars given areas, products and prices from the sheet. Expected dates, totals and messages follow the new facts (for example "Rs 3,270", "Monday 28 September 2026", "Add at least one case", the 60-bottle limit).
+- Fixtures: London to Bangalore, pence to paise, packs to bottles in whole cases, bars given areas, products and prices from the sheet. Expected dates, totals and messages follow the new facts (for example "Rs 3,270", "Monday 28 September 2026", "Add at least one case", the 60-bottle limit).
 - Removed, because the rule they tested no longer exists: the London clock-change test, the summer and winter UTC tests, the Tuesday and Thursday schedule tests, and the "Friday noon cut-off, Monday delivery" schedule test.
-- Replaced by tests of the rules that do exist: IST's half-hour offset at the cut-off (14:29:59 UTC is in time, 14:30 UTC is not); a server still on Sunday while Bengaluru is on Monday; the cut-off boundary for Monday, Tuesday, Wednesday and Thursday areas; the cut-off written as the sheet writes it ("Sunday 8 pm"); a facts file with a Friday delivery day, or an area listed twice, is refused.
+- Replaced by tests of the rules that do exist: IST's half-hour offset at the cut-off (14:29:59 UTC is in time, 14:30 UTC is not); a server still on Sunday while Bangalore is on Monday; the cut-off boundary for Monday, Tuesday, Wednesday and Thursday areas; the cut-off written as the sheet writes it ("Sunday 8 pm"); a facts file with a Friday delivery day, or an area listed twice, is refused.
 - The discontinued product was "Elderflower Cordial"; it is now "Guava and Pink Salt", marked in the seed as not on the sheet because it is no longer sold. The facts sheet lists no discontinued product, so this one is an addition, flagged for the sheet's owner.
 
 **Runs.**
@@ -69,6 +69,6 @@ Make the app tell customers exactly what Copper Pot Mixers' facts sheet says. Re
 
 **Lessons added to AGENTS.md.** Two: read the company's own files before inventing a fact; parse only the section of a document you mean.
 
-**For the facts sheet's owner.** (1) The demo needs a discontinued product for AT4; "Guava and Pink Salt" is used, and is not on the sheet. (2) The sheet does not name a time zone; the app assumes Bengaluru's (India Standard Time).
+**For the facts sheet's owner.** (1) The demo needs a discontinued product for AT4; "Guava and Pink Salt" is used, and is not on the sheet. (2) The sheet does not name a time zone; the app assumes Bangalore's (India Standard Time).
 
-*Note added 2026-09-26 (brief 07): both questions are now answered on the facts sheet, which lists Guava and Pink Salt as no longer sold and states that its times are Bengaluru time. `tests/test_facts_sheet.py` checks both.*
+*Note added 2026-09-26 (brief 07): both questions are now answered on the facts sheet, which lists Guava and Pink Salt as no longer sold and states that its times are Bangalore time. `tests/test_facts_sheet.py` checks both.*

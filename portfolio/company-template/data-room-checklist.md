@@ -100,7 +100,7 @@ Reports use counts and shares; they never include customers' personal data unles
 
 | Done | Item | Kept current |
 |---|---|---|
-| [ ] | **The path decision:** cash flow, asset or held in the portfolio, with its date and reason, from the decision log | Yearly, and on change |
+| [ ] | **The path decision:** cash flow, asset or hold, with its date and reason, from the decision log | Yearly, and on change |
 | [ ] | **Moat audits, last four quarters** ([moat-audit.md](../../playbooks/moat-audit.md)): the scores, the evidence, and what was deepened | Quarterly |
 | [ ] | Evidence behind the strongest moats: owned audience (list size, repeat orders without asking), reputation (reviews, referrals, complaints handled), relationships | Quarterly |
 

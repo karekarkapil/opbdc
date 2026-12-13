@@ -29,7 +29,7 @@ Verify, independently of the builder, that the running app behaves as the spec's
 
 ## Verification
 
-- A scripted session against the live server (sign in through demo mode at chosen Bengaluru times, read pages, submit forms with the tokens the pages served), with the output kept below.
+- A scripted session against the live server (sign in through demo mode at chosen Bangalore times, read pages, submit forms with the tokens the pages served), with the output kept below.
 
 ## Questions
 

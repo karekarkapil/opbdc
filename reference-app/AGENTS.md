@@ -4,7 +4,7 @@ Last checked: 2026-09-26. Read this before every task. Keep it under two pages; 
 
 ## What this is
 
-The reorder page for Copper Pot Mixers (fictional), Bengaluru, which sells craft cocktail mixers to independent bars and cafes. The founder is Meera. A bar manager, on a phone, late at night, sees their last three orders, repeats one with adjusted quantities, confirms, and is told the delivery day. That is the whole product. The spec is `specs/reorder-in-one-tap.md`; if the code and the spec disagree, the spec wins, and you ask.
+The reorder page for Copper Pot Mixers (fictional), Bangalore, which sells craft cocktail mixers to independent bars and cafes. The founder is Meera. A bar manager, on a phone, late at night, sees their last three orders, repeats one with adjusted quantities, confirms, and is told the delivery day. That is the whole product. The spec is `specs/reorder-in-one-tap.md`; if the code and the spec disagree, the spec wins, and you ask.
 
 ## Layout
 
@@ -32,7 +32,7 @@ mypy                               # type checks; settings in pyproject.toml
 
 - Tests first. For a new behavior, write the failing test, show it failing, then write the code.
 - Money is integer paise (Rs 540 is 54000). Never floats. Quantities are bottles; orders are whole cases of six.
-- Times are timezone-aware. Store UTC; judge the cut-off in Bengaluru time (Asia/Kolkata), from the facts file.
+- Times are timezone-aware. Store UTC; judge the cut-off in Bangalore time (Asia/Kolkata), from the facts file.
 - Anything a customer is told as a fact (a day, a time, a price, a charge) comes from the facts sheet, through `facts/facts.toml` or the seed. If the sheet does not say it, the page does not say it: hand it to Meera.
 - The clock is injected (`app.state.clock`), never read directly in the rules, so tests can set the time.
 - SQL uses parameters, never string formatting. Templates are autoescaped; do not mark user data safe.

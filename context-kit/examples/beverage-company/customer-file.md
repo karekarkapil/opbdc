@@ -7,7 +7,7 @@
 Last checked: 2026-09-15
 
 ## Who our customers are
-Owners and managers of independent bars and cafes in Bengaluru, one to five outlets. They order late at night on their phones, care about speed behind the bar, and have little staff time for training. Full definition: [`company-brief.md`](company-brief.md).
+Owners and managers of independent bars and cafes in Bangalore, one to five outlets. They order late at night on their phones, care about speed behind the bar, and have little staff time for training. Full definition: [`company-brief.md`](company-brief.md).
 
 ## The sentences that changed our mind
 - "By the time you answer, I've forgotten what I asked for." (bar manager, two outlets, WhatsApp message, 2026-03-02). What it taught us: late-night reordering needs an instant answer; led to the reorder-in-one-tap spec.

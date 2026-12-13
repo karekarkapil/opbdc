@@ -96,7 +96,7 @@ Last checked: [YYYY-MM-DD]
 
 ## Example: Copper Pot Mixers
 
-*Illustration: Copper Pot Mixers is a fictional company, a small Bengaluru business selling craft cocktail mixers to independent bars and cafes.*
+*Illustration: Copper Pot Mixers is a fictional company, a small Bangalore business selling craft cocktail mixers to independent bars and cafes.*
 
 ```markdown
 # Design system: Copper Pot Mixers

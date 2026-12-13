@@ -52,7 +52,7 @@ Copy this block once per company.
 | Field | [Company name] |
 |---|---|
 | Legal entity and jurisdiction | [name, form, where registered] |
-| Path (Chapter 19): cash flow, asset, or held in the portfolio | [choice, date decided] |
+| Path (Chapter 19): cash flow, asset or hold | [choice, date decided] |
 | Quarterly verdict: grow, keep steady, fix, or close | [verdict, date] |
 | Brand, voice and design system | [link to its filled-in files] |
 | Context kit | [link: facts sheet, customer file, decision log, lessons log] |
@@ -90,7 +90,7 @@ Copy this block once per company.
 
 ## Worked example
 
-*Illustration, and a thought experiment: the founder, Copper Pot Mixers and Ledgerly are fictional. Everywhere else in this repository the two are separate companies with separate founders, both started in late 2025 (Meera runs Copper Pot; Ledgerly's founder is a bookkeeper). Here we imagine one founder holding both, as if Ledgerly had been started later, as "same machine, new customer" (Chapter 16), only after Copper Pot had passed the readiness test. Copper Pot sells craft cocktail mixers to bars and cafes in Bengaluru; Ledgerly is a small bookkeeping-software company selling to micro businesses in the US and UK.*
+*Illustration, and a thought experiment: the founder, Copper Pot Mixers and Ledgerly are fictional. Everywhere else in this repository the two are separate companies with separate founders, both started in late 2025 (Meera runs Copper Pot; Ledgerly's founder is a bookkeeper). Here we imagine one founder holding both, as if Ledgerly had been started later, as "same machine, new customer" (Chapter 16), only after Copper Pot had passed the readiness test. Copper Pot sells craft cocktail mixers to bars and cafes in Bangalore; Ledgerly is a small bookkeeping-software company selling to micro businesses in the US and UK.*
 
 **Holding layer.** Mission: "Small companies that do one useful thing very well, run by one founder and a machine that keeps its promises." One weekly portfolio review, Monday from 9 am, about seventy minutes. A holding company is under discussion with a lawyer and an accountant in each country, because the two companies are in different jurisdictions.
 

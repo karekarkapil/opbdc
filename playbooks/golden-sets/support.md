@@ -32,7 +32,7 @@ For each case:
 
 ## Example cases
 
-*Copper Pot Mixers is a fictional company used for illustration. It sells craft cocktail mixers to independent bars and cafes in Bengaluru.*
+*Copper Pot Mixers is a fictional company used for illustration. It sells craft cocktail mixers to independent bars and cafes in Bangalore.*
 
 ### Case 1: Delivery day
 **Customer message:** "Placed an order just now, when does it come?"

@@ -8,12 +8,12 @@ Last checked: 2026-09-01
 Owner: Meera (founder)
 
 ## What we do
-We make craft cocktail mixers, non-alcoholic syrups and mixers with Indian flavors, and sell them to independent bars and cafes in Bengaluru, so their staff can make a consistent, distinctive drink in seconds on a busy night.
+We make craft cocktail mixers, non-alcoholic syrups and mixers with Indian flavors, and sell them to independent bars and cafes in Bangalore, so their staff can make a consistent, distinctive drink in seconds on a busy night.
 
 ## Who we serve
-- **Our customer:** owners and managers of independent bars and cafes in Bengaluru with one to five outlets.
+- **Our customer:** owners and managers of independent bars and cafes in Bangalore with one to five outlets.
 - **The moment they need us:** late at night after closing, when they check stock and reorder; and on a busy Friday, when a bartender needs a drink to be fast and the same every time.
-- **Not our customer:** large hotel chains (they buy through central procurement with long credit terms we cannot offer); individual home buyers (we do not sell retail yet; see decision D-4); anyone outside Bengaluru (our delivery partner covers Bengaluru city limits only).
+- **Not our customer:** large hotel chains (they buy through central procurement with long credit terms we cannot offer); individual home buyers (we do not sell retail yet; see decision D-4); anyone outside Bangalore (our delivery partner covers Bangalore city limits only).
 
 ## Why we exist
 Independent bars want signature drinks but do not have the staff time to make syrups from scratch every week. As one bar manager put it: "Every Monday my head bartender spends three hours reducing pineapple. I'd rather he was behind the bar." (customer file, 2025-11-14)
@@ -27,7 +27,7 @@ Independent bars want signature drinks but do not have the staff time to make sy
 - We do not offer credit terms, because a small company cannot finance its customers; payment is due on delivery.
 - We do not sell alcohol. Our mixers contain none, and we do not advise on alcohol content of finished drinks.
 - We do not make health claims of any kind.
-- We do not deliver outside Bengaluru, or on Fridays and weekends: bar kitchens are closed to deliveries during the weekend rush.
+- We do not deliver outside Bangalore, or on Fridays and weekends: bar kitchens are closed to deliveries during the weekend rush.
 - We do not sell to large hotel chains (see above).
 - We do not negotiate prices by message. Discounts are never above 10 percent, and only the founder grants them.
 - We do not mention competitors by name.

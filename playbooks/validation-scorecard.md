@@ -74,7 +74,7 @@ Question 9 is specific to building a portfolio: if two good ideas are close, pre
 
 ## Worked example
 
-*Copper Pot Mixers is a fictional company used for illustration. Its founder sells craft cocktail mixers to independent bars and cafes in Bengaluru and is choosing what to build next. All numbers below are invented for the illustration, not data.*
+*Copper Pot Mixers is a fictional company used for illustration. Its founder sells craft cocktail mixers to independent bars and cafes in Bangalore and is choosing what to build next. All numbers below are invented for the illustration, not data.*
 
 Three candidate problems came out of the research and ten conversations:
 

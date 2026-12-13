@@ -69,7 +69,7 @@ Check the right-hand column against the five things Chapter 1 says never delegat
 
 ### Illustration
 
-*Copper Pot Mixers is a fictional company used for illustration: a small Bengaluru business selling craft cocktail mixers to independent bars and cafes.* Three rows of its founder's sketch might read:
+*Copper Pot Mixers is a fictional company used for illustration: a small Bangalore business selling craft cocktail mixers to independent bars and cafes.* Three rows of its founder's sketch might read:
 
 | Function | One job an agent could do | One decision that stays with the founder |
 |---|---|---|

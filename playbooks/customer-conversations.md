@@ -59,7 +59,7 @@ Five principles, then the questions.
 
 > Hi [first name],
 >
-> I'm [your name]. I [run / am starting] [one line about you, e.g. a small company that makes cocktail mixers for bars in Bengaluru]. I noticed [something specific and real about them: a post, a menu, a review, a mutual contact].
+> I'm [your name]. I [run / am starting] [one line about you, e.g. a small company that makes cocktail mixers for bars in Bangalore]. I noticed [something specific and real about them: a post, a menu, a review, a mutual contact].
 >
 > I'm trying to understand how [their kind of business] handles [the problem area], and I'd value 20 minutes of your experience. I'm not selling anything. I'd be glad to share what I learn from the conversations.
 >

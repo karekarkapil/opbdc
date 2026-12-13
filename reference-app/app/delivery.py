@@ -57,7 +57,7 @@ def delivery_day(placed_at: datetime, schedule: DeliverySchedule, area: str) -> 
         return DeliveryDay(None, False, reason)
     weekday = schedule.area_days[area]
 
-    # Judge the cut-off in Bengaluru time, not the server's (B3).
+    # Judge the cut-off in Bangalore time, not the server's (B3).
     local = placed_at.astimezone(schedule.timezone)
     week_start = local.date() - timedelta(days=local.weekday())
     cutoff_date = week_start + timedelta(days=schedule.cutoff_weekday)
